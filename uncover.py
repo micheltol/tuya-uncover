@@ -86,8 +86,112 @@ _TUYA_KNOWN_VENDORS = {
         "brand": "Spectrum Smart",
         "client_id": "t8aygqqdh8u7nd5j5kcf",
         "secret": "A_avfpxsmwwt9txxg8eyd4pppfdqdyydqg_xsxdsvwgt7kdpe8xj38nvkxw4gaw4dkh",
+    },
+    "tesla": {
+        "brand": "Tesla Smart",
+        "client_id": "gwfwneqcq8xhqghp47wq",
+        "secret": "A_3kfxrauppxvtrmknr4mxatacdf7yvmfg_hrwpnqjag5jp3mkcsm59agm8u5dfuxka",
+    },
+    "lscsmartconnect": {
+        "brand": "LSC Smart Connect",
+        "client_id": "q594qaqdpy89gmvyndtp",
+        "secret": "A_yegjfwuukevd8qfxw3rjfr5sj43p5gpr_xh59e8qykn4sp7jyh7rwaq3ykfwf8e5n",
+    },
+    "alecoair": {
+        "brand": "AlecoAir",
+        "client_id": "pvufcdrftnfkt4rqkxs5",
+        "secret": "A_48vafqcmrfx4mvjrph4j4ayfe9hctnkd_jmehruant8ag7nscxn8u47u9yf8h48e7",
+    },
+    "philipssmartselect": {
+       "brand": "Philips Smart Select",
+       "client_id": "ajc33deua7sey8gkg8st",
+       "secret": "A_995k5m8tpah4snp7xu59mcvmfhkhv7mk_kts7cj7mrxgjv7nqcjp9wata3t7ehwya",
+    },
+    "noussmart": {
+       "brand": "Nous Smart",
+       "client_id": "dhs3xggvwehvc5tj9xqp",
+       "secret": "A_wwwrnvy7gayy9dvp5nuahyd5d3j4kyxp_7vgwxdy589jtwwee7rugayxrderkekww",
+    },
+    "nedis": {
+       "brand": "Nedis Smartlife",
+       "client_id": "pettfwyepwpwwhxy57gp",
+       "secret": "A_73p8kvkhsted5fxvx8pfudk5hwtmnjr3_yptwxx4t9rkmcppyagwpd43y77tnpw8s",
+    },
+    "blitzwolf": {
+       "brand": "Blitzwolf",
+       "client_id": "xpqw7hnghsyvt7y84qr3",
+       "secret": "A_yf3skmg73upyytecsy5tjg58tdmh87t3_vgq3jywdfa8kqyr7eaq7cgm387e53ew9",
+    },
+    "airam": {
+       "brand": "Airam SmartHome",
+       "client_id": "efaxsa7hyadmwvw89mvj",
+       "secret": "A_c8cse843mexx8umvdsrqfmx3hs47fk93_jm5tdcyv8hr4kdfq8mxkvf9hj59pte3j",
+    },
+    "treatlife": {
+       "brand": "Treatlife",
+       "client_id": "8yncru89qa8495mdutya",
+       "secret": "A_37enmfsnr4r3w8j5cd3fxmhm97gaatxx_y4gn37gryf5ufqhqgh99r9wp3h44dp95"
+    },
+    "settiplus": {
+       "brand": "Setti+",
+       "client_id": "8fjupshhjwqq4auxtd4m",
+       "secret": "A_4eqrx7y3sygqv5eragnwxnetv3epsj4f_svhcum73wnvaehgv88wdj5dddfxrt48u"
+    },
+    "overmax": {
+       "brand": "Overmax Control",
+       "client_id": "um7ysycqag83et8drf8n",
+       "secret": "A_jpjmj4vp5gvwmdpf8hk5yjkrj3teegve_kwqsmrup5qrx4rpgssrkt7dngq8c53q9"
+    },
+    "artika": {
+       "brand": "Artika",
+       "client_id": "7htkwyyja9h3yuh9w7qj",
+       "secret": "A_gyw7grhscq9ewwmdhygnchqattuyyapy_kvfa8gtvuu9fdetpvt99443gy4h34pqk"
+    },
+    "xch2023": {
+       "brand": "Xtreme Connected Home",
+       "client_id": "4jgkenx3w5gpfuh9mfux",
+       "secret": "A_k3cwmej33schtsu75drn75gjrvyqrspd_ernnu7n85ynkmnesvn4hpvqdjy5rqatr"
+    },
+    "creelighting": {
+       "brand": "Cree Lighting",
+       "client_id": "yaus4vykgfgnaum75h8c",
+       "secret": "A_pws4aa9ux4dhrvwxgj37pptsgu9dys8q_3wqevmkewf7kqum3dm79tjjg7asqw9dc"
+    },
+    "atomi": {
+       "brand": "Atomi Smart",
+       "client_id": "4upds48whre7hmjdkxdc",
+       "secret": "A_k5nk85d8xf3mde4jjjney3s4un7e74a9_ecm3chpyv75nsvuyfk3vp4qd9avjffn7"
+    },
+    "kogan": {
+       "brand": "Kogan SmarterHome",
+       "client_id": "e7w4qupjxvym7cyatptt",
+       "secret": "A_cs8387f4d574aqh7kkw8rjgtprf3t79y_xfng74ctkrr3q4ehtysh83cmd4xukjya"
+    },
+    "brilliant": {
+       "brand": "Brilliant Smart",
+       "client_id": "wq7m89tnerf73wnxg9v4",
+       "secret": "A_5gqrr4ue8dwuvptfghpmahate9r74cet_px9evfh98hr3eg5ape8avvrdsm93cpxy"
+    },
+    "petoneer": {
+       "brand": "Petoneer",
+       "client_id": "qxrvsdynvsp3ep98t7ct",
+       "secret": "A_sacm7rrwydn9vx5eergq5xjk44ytmrhs_jag9gue7tc4dwsdhtahq7tj83cmggumf"
+    },
+    "goldair": {
+       "brand": "Goldair",
+       "client_id": "m8eaj959wvg8t34mgvvf",
+       "secret": "A_8ju3yvffeqkqe9sjkmtfwwvya7p8rkfu_ed8mafnvhvdcwtt5pp3msh7s3npv339s"
+    },
+    "cleanairoptima": {
+       "brand": "Clean Air Optima",
+       "client_id": "fs79kx7aqug834sq4a59",
+       "secret": "A_ddrnr7t7qakpt4ysyq3u85kayajkdwge_9a33qeq5mptdgkjew7wh3fkednf4khds"
+    },
+    "cecotec": {
+       "brand": "Cecotec",
+       "client_id": "gxrfvnd347yrueewmhvk",
+       "secret": "A_tr9chggcv7kuwc4cxntamkcr4n3uwxns_5r33gm3ayhhydkp5msn8tk3kknnykhse"
     }
-
 }
 
 _LOGGER = logging.getLogger(__name__)
