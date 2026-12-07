@@ -1,0 +1,9 @@
+.git
+.github
+.vscode
+.devcontainer
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
